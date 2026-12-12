@@ -21,7 +21,7 @@ Market multiples compare a company's share price with one of its financial indic
 
 This skill has no stage with an external effect: it only reads and calculates. Opening an account, placing instructions at a broker or moving money are outside it; if the person asks for them, the agent declines and points to their own broker or advisor.
 
-The agent executes every step it has tools for (files, commands, connectors, browser, MCP) and only hands the rest to the person. Mark with "(forge advice)" at its end every claim in a stage's Goal, Output and Agent does lines that the source does not support (advice, extra steps, numbers, claims the forge added); an unmarked claim there is taken as said in the source. Structural lines ("Input:", "Capability needed:", "Person does:", "If no tool is available:", "Confirm with the person before:") need no mark.
+The agent executes every step it has tools for (files, commands, connectors, browser, MCP) and only hands the rest to the person. Lines ending in (forge advice) are guidance added beyond the original method.
 
 ### Stage 1: Gather the inputs
 
@@ -43,7 +43,7 @@ The agent executes every step it has tools for (files, commands, connectors, bro
 - Agent does: shows the formula next to each result, using `scripts/multiples.py` (by full path, `python multiples.py '<json>'`) or doing the arithmetic itself. (forge advice for the script)
 - Person does: nothing.
 - If no tool is available: do the divisions by hand and show them.
-- Quality checks (forge advice unless stated): a worked check: price 40 with 2 in dividends gives 5% (stated in the method); value 2 billion over EBITDA 250 million gives 8 times, meaning the company is valued at eight times its yearly operating cash flow (stated in the method); a multiple with a zero or negative denominator is reported as "not meaningful", never as a number.
+- Quality checks (forge advice unless stated): a worked check: price 40 with 2 in dividends gives 5% (from the method); value 2 billion over EBITDA 250 million gives 8 times, meaning the company is valued at eight times its yearly operating cash flow (from the method); a multiple with a zero or negative denominator is reported as "not meaningful", never as a number.
 
 ### Stage 3: Read each multiple
 
@@ -71,7 +71,7 @@ The agent executes every step it has tools for (files, commands, connectors, bro
   - B: P/VP 3 may mean overvalued, or big expectations for intangibles and future growth; the 1 percent yield suggests it reinvests its profit.
 - Person does: names the peers, or approves the ones the agent suggests.
 - If no tool is available: the person provides the peers' numbers.
-- Quality checks (forge advice unless stated): compare only inside the same sector, because different sectors have naturally different multiples (a technology company may carry a higher P/L for growth, a utility a lower one for stability) (stated in the method).
+- Quality checks (forge advice unless stated): compare only inside the same sector, because different sectors have naturally different multiples (a technology company may carry a higher P/L for growth, a utility a lower one for stability) (from the method).
 
 ### Stage 5: Put it in context and report
 
@@ -98,15 +98,15 @@ The agent executes every step it has tools for (files, commands, connectors, bro
 - Every number has a source and a date; units and periods agree.
 - Zero or negative profit, book value or EBITDA gives "not meaningful", not a number.
 - The calculator's tests pass (`python -m pytest tests`) before the script is trusted.
-- Comparisons stay inside one sector (stated in the method).
+- Comparisons stay inside one sector (from the method).
 
 ## Pitfalls
 
 (forge advice unless stated)
 
-- Reading one multiple alone (stated in the method), or reading "low" as "cheap" and "high" as "expensive" without asking why.
-- Comparing companies of different sectors (stated in the method).
-- Treating a high dividend yield as good without checking that profit supports it (stated in the method).
+- Reading one multiple alone (from the method), or reading "low" as "cheap" and "high" as "expensive" without asking why.
+- Comparing companies of different sectors (from the method).
+- Treating a high dividend yield as good without checking that profit supports it (from the method).
 - Mixing periods or share classes, or using stale data.
 - Presenting the output as advice. It is information.
 
