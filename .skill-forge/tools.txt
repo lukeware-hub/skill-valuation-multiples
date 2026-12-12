@@ -1,0 +1,9 @@
+# Tool, product, vendor and model names to keep out of SKILL.md steps, one per line.
+# check_skill.py fails if any appears in SKILL.md.
+BTG
+brapi
+Alpha Vantage
+yfinance
+Fundamentus
+Status Invest
+Excel

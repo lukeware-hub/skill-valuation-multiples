@@ -1,0 +1,15 @@
+{
+  "name": "skill-valuation-multiples",
+  "version": "0.1.0",
+  "description": "Teaches the agent to read and compute the main market multiples (P/E, P/B, dividend yield, EV/EBITDA), interpret them in context and compare companies, with a small calculator script.",
+  "author": {
+    "name": "lukeware-hub"
+  },
+  "homepage": "https://github.com/lukeware-hub/skill-valuation-multiples",
+  "repository": "https://github.com/lukeware-hub/skill-valuation-multiples",
+  "license": "MIT",
+  "keywords": [
+    "skill",
+    "youtube"
+  ]
+}
