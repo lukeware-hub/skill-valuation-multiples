@@ -37,7 +37,7 @@ These are suggestions, not steps. Each entry is labelled with the month it was l
 
 ### Alternatives
 
-- Add P/EBIT or price-to-sales as extra lenses when EBITDA or earnings are distorted (example, as of 2026-12; forge advice, not covered by the original method)
+- Add P/EBIT or price-to-sales as extra lenses when EBITDA or earnings are distorted (example, as of 2026-12)
 
 ## Compare
 
@@ -47,4 +47,4 @@ These are suggestions, not steps. Each entry is labelled with the month it was l
 
 ### Alternatives
 
-- Compare with the sector median or the company's own multiple history instead of one peer (example, as of 2026-12; forge advice)
+- Compare with the sector median or the company's own multiple history instead of one peer (example, as of 2026-12)
